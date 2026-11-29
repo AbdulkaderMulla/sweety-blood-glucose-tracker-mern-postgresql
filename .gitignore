@@ -1,0 +1,9 @@
+node_modules/
+**/node_modules/
+dist/
+.env
+work/
+outputs/*.zip
+.DS_Store
+coverage/
+npm-debug.log*
